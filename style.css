@@ -1,0 +1,79 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+}
+
+.container {
+    border: 3px solid rgb(67, 124, 170);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+header {
+    background: rgb(30, 30, 121);
+    color: white;
+    padding: 15px;
+}
+
+.tagline {
+    padding: 10px;
+}
+
+.search {
+    background: rgb(72, 61, 142);
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+input {
+    padding: 8px;
+    width: 40%;
+}
+
+nav {
+    background: rgb(70, 130, 180);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+section {
+    background: aliceblue;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1 {
+    color: rgb(25, 25, 112);
+}
+
+button {
+    background: orange;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+@media (max-width: 600px) {
+    .search, section {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: block;
+    }
+
+    input {
+        width: 100%;
+    }
+}
